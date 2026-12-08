@@ -1,3 +1,3 @@
 #EXTM3U url-tvg="https://assets.livednow.com/epg.xml"
 #EXTINF:-1 tvg-id="無綫新聞台" tvg-logo="https://assets.livednow.com/logo/無線新聞台.png" group-title="新聞財經",無線新聞台
-https://prd-vcache.edge-global.akamai.tvb.com/__cl/../s12r21/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1796609620~exp=1799201620~acl=/__cl/../s12r21/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=f0b4428dfc4fe2e2622f9e56a34f3037a8bedabcb5f72c3ff87b33d85307102b&p=3000
+https://prd-vcache.edge-global.akamai.tvb.com/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/index.m3u8?hdnea=ip=0.0.0.0~st=1796712892~exp=1799304892~acl=/__cl/slocalr2625/__c/ott_I-NEWS_h264/__op/bks/__f/*~hmac=afafa29fc04b8b24c2a0990d8b3cc1b73b5eb12a433dd2ca00b3b83c8c8bc72a&p=3000
